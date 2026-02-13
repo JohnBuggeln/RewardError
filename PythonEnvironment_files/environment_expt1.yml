@@ -1,0 +1,14 @@
+name: adam_base
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8.18
+  - numba=0.57.0
+  - pandas=1.5.3
+  - dill=0.3.7
+  - pingouin=0.5.1
+  - scipy=1.10.0
+  - jupyterlab
+  - tqdm=4.65
+prefix: /Users/johnbuggeln/miniconda3/envs/adam_base
