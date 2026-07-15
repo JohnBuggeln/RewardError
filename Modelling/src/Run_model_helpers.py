@@ -87,7 +87,7 @@ def run_experimental_model_expt1_2(model, high_params, low_params):
     N = 500 # number of subjects for each run
     high_subs = []
     low_subs = []
-    corrections = np.empty((2, N, 4, 6)) #Group, Subject, Clamp, ...
+    corrections = np.empty((2, N, 4, 6)) #Group, Subject, Clamp, Sub-blocks (pseudorandomized)
     # Data(number of blocks/number of error clamps of each short-history type.)
     
 
